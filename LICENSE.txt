@@ -1,0 +1,48 @@
+LICENCIA DE USO DE tagcode.Sdk.Addendas
+Copyright (c) TAG CODE DE MÉXICO (RFC TCM220110633)
+
+Al instalar o usar esta biblioteca aceptas esta licencia.
+
+1. Uso gratuito
+   TAG CODE DE MÉXICO ("tag code") te otorga una licencia gratuita, no exclusiva
+   y sin límite de tiempo para usar esta biblioteca en cualquier proyecto,
+   incluidos los comerciales. Para usarla necesitas una cuenta de tag code:
+   cada comprobante al que se agrega una addenda consume los créditos de tu
+   cuenta.
+
+2. Distribución
+   Puedes distribuir la biblioteca, sin modificarla, como parte de tus
+   aplicaciones y entregarla a tus clientes con ellas, sin costo ni aviso previo.
+
+3. Restricciones
+   No puedes vender la biblioteca por separado, publicarla como propia, quitar
+   sus avisos de propiedad ni hacer ingeniería inversa, salvo lo que la ley
+   permita.
+
+4. Propiedad
+   La biblioteca y las marcas de tag code son propiedad de TAG CODE DE MÉXICO.
+   Esta licencia no transmite ninguno de esos derechos. Los comprobantes y
+   documentos que generes son tuyos.
+
+5. Tus datos
+   La biblioteca envía a la API de tag code los comprobantes y los datos con los
+   que se arma la addenda. No guarda archivos por su cuenta. El resguardo de tu
+   token es tu responsabilidad.
+
+6. Responsabilidad
+   La biblioteca se entrega gratuitamente y "tal como está". tag code no
+   garantiza que cubra todos los casos. Eres responsable de verificar el
+   contenido de tus comprobantes y de cumplir tus obligaciones fiscales. En la
+   medida que la ley lo permita, tag code no responde por daños, multas, recargos
+   o pérdidas derivados de su uso, salvo dolo o culpa grave.
+
+7. Otros servicios
+   Esta licencia cubre solo la biblioteca. La API y los demás servicios de tag
+   code se rigen por sus Términos y condiciones:
+   https://tagcode.com.mx/terminos
+
+8. Terminación y ley aplicable
+   La licencia termina si incumples sus condiciones. Se rige por las leyes de
+   México, con jurisdicción de los tribunales de Victoria de Durango, Durango.
+
+Contacto: contacto@tagcode.com.mx

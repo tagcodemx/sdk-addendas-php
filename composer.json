@@ -1,0 +1,17 @@
+{
+    "name": "tagcode/sdk-addendas",
+    "description": "Agrega a tus CFDI 4.0 la addenda de OXXO, FEMSA, Walmart, Soriana, Coppel y más, desde PHP con la API de tag code.",
+    "type": "library",
+    "keywords": ["cfdi", "cfdi40", "addenda", "sat", "factura", "facturacion", "mexico", "oxxo", "walmart", "soriana"],
+    "homepage": "https://tagcode.com.mx/docs/sdk/addendas",
+    "license": "proprietary",
+    "authors": [{ "name": "TAG CODE DE MÉXICO", "email": "contacto@tagcode.com.mx" }],
+    "require": {
+        "php": ">=8.0",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": { "tagcode\\Sdk\\Addendas\\": "src/" }
+    }
+}
